@@ -19,6 +19,8 @@ export const Route = createFileRoute("/timetable")({
       { name: "description", content: "Your weekly class timetable, color-coded by subject." },
       { property: "og:title", content: "Class Timetable — StudentHub" },
       { property: "og:description", content: "Your weekly class timetable, color-coded by subject." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: TimetablePage,

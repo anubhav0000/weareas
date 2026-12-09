@@ -30,6 +30,8 @@ export const Route = createFileRoute("/attendance")({
       { name: "description", content: "Mark present or absent each day, skip exam days, and see how many classes you can miss." },
       { property: "og:title", content: "Attendance Calculator — StudentHub" },
       { property: "og:description", content: "Mark present or absent each day, skip exam days, and see how many classes you can miss." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: AttendancePage,

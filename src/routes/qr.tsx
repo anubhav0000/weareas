@@ -10,6 +10,8 @@ export const Route = createFileRoute("/qr")({
       { name: "description", content: "Turn any link or text into a downloadable QR code." },
       { property: "og:title", content: "QR Generator — StudentHub" },
       { property: "og:description", content: "Turn any link or text into a downloadable QR code." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: QrPage,

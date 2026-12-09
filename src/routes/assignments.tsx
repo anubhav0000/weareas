@@ -18,6 +18,8 @@ export const Route = createFileRoute("/assignments")({
       { name: "description", content: "Track assignments and due dates." },
       { property: "og:title", content: "Assignments — StudentHub" },
       { property: "og:description", content: "Track assignments and due dates." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: AssignmentsPage,

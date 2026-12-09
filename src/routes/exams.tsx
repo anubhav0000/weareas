@@ -18,6 +18,8 @@ export const Route = createFileRoute("/exams")({
       { name: "description", content: "Upcoming exams with live countdowns." },
       { property: "og:title", content: "Exam Reminders — StudentHub" },
       { property: "og:description", content: "Upcoming exams with live countdowns." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: ExamsPage,

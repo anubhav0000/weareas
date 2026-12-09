@@ -10,6 +10,8 @@ export const Route = createFileRoute("/projects")({
       { name: "description", content: "Manage group projects, members and shared tasks." },
       { property: "og:title", content: "Group Projects — StudentHub" },
       { property: "og:description", content: "Manage group projects, members and shared tasks." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: ProjectsPage,

@@ -31,6 +31,8 @@ export const Route = createFileRoute("/")({
       { name: "description", content: "Your day at a glance: classes, assignments, attendance, expenses and the next exam." },
       { property: "og:title", content: "Dashboard — StudentHub" },
       { property: "og:description", content: "Your day at a glance: classes, assignments, attendance, expenses and the next exam." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: Dashboard,

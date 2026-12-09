@@ -18,6 +18,8 @@ export const Route = createFileRoute("/subjects")({
       { name: "description", content: "Manage your subjects, codes and colors." },
       { property: "og:title", content: "Subjects — StudentHub" },
       { property: "og:description", content: "Manage your subjects, codes and colors." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: SubjectsPage,
